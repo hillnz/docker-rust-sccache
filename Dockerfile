@@ -8,6 +8,6 @@ ARG SCCACHE_VERSION=v0.23.0
 COPY download-sccache.sh ./
 RUN ./download-sccache.sh
 
-FROM rust:1.100.1
+FROM rust:1.101.0
 
 COPY --from=downloader /tmp/sccache/sccache /usr/local/bin/sccache
